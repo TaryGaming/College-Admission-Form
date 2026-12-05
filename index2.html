@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Details | Admission Form</title>
+    <link rel="stylesheet" href="admission.css">
+    <script>
+        if (new URLSearchParams(window.location.search).get("step") !== "personal") {
+            window.location.replace("index1.html");
+        }
+    </script>
+    
+</head>
+
+<body>
+    <header class="box site-header">
+        <div class="left-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFiamzT3mtTsSc43jD4iywyCypDPoIm5uEGmIhHUq0gSQC8DkcOvzlvhE&amp;s=10"
+                alt="Official crest seal of Madhav Institute of Technology and Science, Gwalior">
+        </div>
+        <div class="center-text">
+            <div class="hindi-title">माधव प्रौद्योगिकी एवं विज्ञान संस्थान, ग्वालियर (म.प्र.), भारत</div>
+            <div class="english-title">MADHAV INSTITUTE OF TECHNOLOGY &amp; SCIENCE, GWALIOR (M.P.), INDIA</div>
+            <div class="status-deemed">Deemed University</div>
+            <div class="declaration-text">(Declared under Distinct Category by Ministry of Education, Government of India)</div>
+            <div class="naac-rating">NAAC ACCREDITED WITH A++ GRADE</div>
+        </div>
+        <div class="right-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp2v7QZM4KKl48TxULTND4VnPQHC-QDqdHZgBt4Tm0I-KYjz6XNlAQdZM&amp;s=10"
+                alt="MITS Modern Logo">
+        </div>
+    </header>
+
+    <main>
+        <section class="box admission-form" aria-labelledby="admission-title">
+            <h1 id="admission-title">Admission Form</h1>
+            <nav class="admission-progress" aria-label="Admission progress">
+                <ol class="progress-steps">
+                    <li class="progress-step"><span class="progress-step-name">Degree</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step is-current" aria-current="step"><span class="progress-step-name">Personal Details</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Academic Details</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Uploads</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Review</span><span class="progress-dot" aria-hidden="true"></span></li>
+                </ol>
+            </nav>
+            <form name="application-form" method="POST" action="index6.html" data-step="personal" enctype="multipart/form-data">
+                <input type="hidden" name="form-name" value="application-form">
+                <p class="form-error" id="required-fields-error" role="alert" aria-live="assertive" hidden>
+                    All details are mandatory. Please complete every required field before submitting.
+                </p>
+                <fieldset class="form-section step-personal">
+                    <legend>Personal Details</legend>
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" name="full_name" autocomplete="name" pattern="[A-Za-z]+(?: [A-Za-z]+)*" title="Use letters A-Z and spaces only." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="student-mobile">Student's Mobile Number</label>
+                            <input type="tel" id="student-mobile" name="student_mobile" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" title="Enter a valid 10-digit phone number using digits 0-9." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="student-email">Student's Email ID</label>
+                            <input type="email" id="student-email" name="student_email" autocomplete="email" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="date-of-birth">Date of Birth (DOB)</label>
+                            <input type="date" id="date-of-birth" name="date_of_birth" max="2015-12-31" title="Enter a valid date of birth on or before 31 December 2015." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">Select gender</option>
+                                <option value="female">Female</option>
+                                <option value="male">Male</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="blood-group">Blood Group</label>
+                            <select id="blood-group" name="blood_group" required>
+                                <option value="">Select blood group</option>
+                                <option>A+</option><option>A-</option>
+                                <option>B+</option><option>B-</option>
+                                <option>AB+</option><option>AB-</option>
+                                <option>O+</option><option>O-</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="category">Category</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select category</option>
+                                <option>General</option>
+                                <option>OBC</option>
+                                <option>SC</option>
+                                <option>ST</option>
+                                <option>EWS</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="religion">Student Religion</label>
+                            <select id="religion" name="religion" required>
+                                <option value="">Select religion</option>
+                                <option value="hinduism">Hinduism</option>
+                                <option value="islam">Islam</option>
+                                <option value="christianity">Christianity</option>
+                                <option value="sikhism">Sikhism</option>
+                                <option value="buddhism">Buddhism</option>
+                                <option value="jainism">Jainism</option>
+                                <option value="zoroastrianism">Zoroastrianism (Parsi)</option>
+                                <option value="judaism">Judaism</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="father-name">Father's Name</label>
+                            <input type="text" id="father-name" name="father_name" pattern="[A-Za-z]+(?: [A-Za-z]+)*" title="Use letters A-Z and spaces only." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="father-occupation">Father's Occupation</label>
+                            <input type="text" id="father-occupation" name="father_occupation" pattern="[A-Za-z]+(?: [A-Za-z]+)*" title="Use letters A-Z and spaces only." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="father-mobile">Father's Mobile Number</label>
+                            <input type="tel" id="father-mobile" name="father_mobile" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" title="Enter a valid 10-digit phone number using digits 0-9." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="father-email">Father's Email ID</label>
+                            <input type="email" id="father-email" name="father_email" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="mother-name">Mother's Name</label>
+                            <input type="text" id="mother-name" name="mother_name" pattern="[A-Za-z]+(?: [A-Za-z]+)*" title="Use letters A-Z and spaces only." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="mother-occupation">Mother's Occupation</label>
+                            <input type="text" id="mother-occupation" name="mother_occupation" pattern="[A-Za-z]+(?: [A-Za-z]+)*" title="Use letters A-Z and spaces only." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="mother-mobile">Mother's Mobile Number</label>
+                            <input type="tel" id="mother-mobile" name="mother_mobile" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" title="Enter a valid 10-digit phone number using digits 0-9." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="mother-email">Mother's Email ID</label>
+                            <input type="email" id="mother-email" name="mother_email" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section step-personal">
+                    <legend>Address Details</legend>
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="state">State / Union Territory</label>
+                            <select id="state" name="state" autocomplete="address-level1" required>
+                                <option value="">Select state or union territory</option>
+                                <option>Andhra Pradesh</option>
+                                <option>Arunachal Pradesh</option>
+                                <option>Assam</option>
+                                <option>Bihar</option>
+                                <option>Chhattisgarh</option>
+                                <option>Goa</option>
+                                <option>Gujarat</option>
+                                <option>Haryana</option>
+                                <option>Himachal Pradesh</option>
+                                <option>Jharkhand</option>
+                                <option>Karnataka</option>
+                                <option>Kerala</option>
+                                <option>Madhya Pradesh</option>
+                                <option>Maharashtra</option>
+                                <option>Manipur</option>
+                                <option>Meghalaya</option>
+                                <option>Mizoram</option>
+                                <option>Nagaland</option>
+                                <option>Odisha</option>
+                                <option>Punjab</option>
+                                <option>Rajasthan</option>
+                                <option>Sikkim</option>
+                                <option>Tamil Nadu</option>
+                                <option>Telangana</option>
+                                <option>Tripura</option>
+                                <option>Uttar Pradesh</option>
+                                <option>Uttarakhand</option>
+                                <option>West Bengal</option>
+                                <option>Andaman and Nicobar Islands</option>
+                                <option>Chandigarh</option>
+                                <option>Dadra and Nagar Haveli and Daman and Diu</option>
+                                <option>Delhi</option>
+                                <option>Jammu and Kashmir</option>
+                                <option>Ladakh</option>
+                                <option>Lakshadweep</option>
+                                <option>Puducherry</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="city">City</label>
+                            <select id="city" name="city" autocomplete="address-level2" required disabled>
+                                <option value="">Select a state first</option>
+                            </select>
+                        </div>
+                        <div class="form-field" id="other-city-field" hidden>
+                            <label for="other-city">Enter City</label>
+                            <input type="text" id="other-city" name="other_city" autocomplete="address-level2">
+                        </div>
+                        <div class="form-field">
+                            <label for="pincode">Pincode</label>
+                            <input type="text" id="pincode" name="pincode" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" maxlength="6" title="Enter a 6-digit pincode" required>
+                            <p class="pin-lookup-hint">Enter PIN code first to auto-fill State &amp; City.</p>
+                            <p class="pin-lookup-status" id="pincode-lookup-status" role="status" aria-live="polite" hidden></p>
+                        </div>
+                        <div class="form-field full-width">
+                            <label for="address">Address</label>
+                            <textarea id="address" name="address" autocomplete="street-address" required></textarea>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button class="reset-button back-button" type="button" data-back="index1.html">Back</button>
+                    <button class="reset-button" type="reset">Reset</button>
+                    <button class="submit-button" type="button" data-next="index3.html">Next</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <script>
+        const applicationForm = document.querySelector('form[name="application-form"]');
+        const requiredFieldsError = document.querySelector("#required-fields-error");
+
+        applicationForm.addEventListener("invalid", () => {
+            requiredFieldsError.hidden = false;
+        }, true);
+
+        const hideErrorWhenComplete = () => {
+            if (applicationForm.querySelector(":invalid") === null) {
+                requiredFieldsError.hidden = true;
+            }
+        };
+
+        applicationForm.addEventListener("input", hideErrorWhenComplete);
+        applicationForm.addEventListener("change", hideErrorWhenComplete);
+        applicationForm.addEventListener("submit", () => {
+            requiredFieldsError.hidden = true;
+        });
+
+        applicationForm.addEventListener("reset", () => {
+            requiredFieldsError.hidden = true;
+        });
+    </script>
+    <script src="form-state.js"></script>
+
+</body>
+
+</html>

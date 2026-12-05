@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Academic Details | Admission Form</title>
+    <link rel="stylesheet" href="admission.css">
+</head>
+<body>
+    <header class="box site-header">
+        <div class="left-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFiamzT3mtTsSc43jD4iywyCypDPoIm5uEGmIhHUq0gSQC8DkcOvzlvhE&s=10" alt="Official crest seal of Madhav Institute of Technology and Science, Gwalior">
+        </div>
+        <div class="center-text">
+            <div class="hindi-title">माधव प्रौद्योगिकी एवं विज्ञान संस्थान, ग्वालियर (म.प्र.), भारत</div>
+            <div class="english-title">MADHAV INSTITUTE OF TECHNOLOGY &amp; SCIENCE, GWALIOR (M.P.), INDIA</div>
+            <div class="status-deemed">Deemed University</div>
+            <div class="declaration-text">(Declared under Distinct Category by Ministry of Education, Government of India)</div>
+            <div class="naac-rating">NAAC ACCREDITED WITH A++ GRADE</div>
+        </div>
+        <div class="right-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp2v7QZM4KKl48TxULTND4VnPQHC-QDqdHZgBt4Tm0I-KYjz6XNlAQdZM&amp;s=10" alt="MITS Modern Logo">
+        </div>
+    </header>
+
+    <main>
+        <section class="box admission-form" aria-labelledby="admission-title">
+            <h1 id="admission-title">Admission Form</h1>
+            <nav class="admission-progress" aria-label="Admission progress">
+                <ol class="progress-steps">
+                    <li class="progress-step"><span class="progress-step-name">Degree</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Personal Details</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step is-current" aria-current="step"><span class="progress-step-name">Academic Details</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Uploads</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Review</span><span class="progress-dot" aria-hidden="true"></span></li>
+                </ol>
+            </nav>
+            <form data-step="academic">
+                <p class="form-error" role="alert" aria-live="assertive" hidden>All details are mandatory. Please complete every required field before continuing.</p>
+                <fieldset class="form-section step-academic">
+                    <legend>Academic Details</legend>
+                    <fieldset class="form-section academic-subsection">
+                        <legend>Class 10</legend>
+                        <div class="form-grid">
+                            <div class="form-field"><label for="class-10-marks">Marks Obtained</label><input type="number" id="class-10-marks" name="class_10_marks" min="0" step="any" required></div>
+                            <div class="form-field"><label for="class-10-total-marks">Total Marks</label><input type="number" id="class-10-total-marks" name="class_10_total_marks" min="1" step="any" required></div>
+                            <div class="form-field"><label for="class-10-percentage">Percentage</label><input type="text" id="class-10-percentage" name="class_10_percentage" placeholder="Calculated automatically" readonly></div>
+                            <div class="form-field"><label for="class-10-roll-number">Roll Number</label><input type="text" id="class-10-roll-number" name="class_10_roll_number" required></div>
+                            <div class="form-field"><label for="class-10-year">Passing Year</label><input type="number" id="class-10-year" name="class_10_passing_year" min="2000" max="2100" title="Enter a passing year from 2000 onward." required></div>
+                            <div class="form-field"><label for="class-10-school-name">School Name</label><input type="text" id="class-10-school-name" name="class_10_school_name" required></div>
+                            <div class="form-field"><label for="class-10-school-state">School State</label><select id="class-10-school-state" name="class_10_school_state" required><option value="">Select state or union territory</option></select></div>
+                            <div class="form-field"><label for="class-10-school-city">School City</label><select id="class-10-school-city" name="class_10_school_city" required disabled><option value="">Select a state first</option></select></div>
+                            <div class="form-field" id="class-10-other-school-city-field" hidden><label for="class-10-other-school-city">Other School City</label><input type="text" id="class-10-other-school-city" name="class_10_other_school_city"></div>
+                            <div class="form-field"><label for="class-10-school-pincode">School Pincode</label><input type="text" id="class-10-school-pincode" name="class_10_school_pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" title="Enter a 6-digit pincode" required><p class="pin-lookup-hint">Enter PIN code first to auto-fill State &amp; City.</p><p class="pin-lookup-status" id="class-10-school-pincode-status" role="status" aria-live="polite" hidden></p></div>
+                            <div class="form-field full-width"><label for="class-10-school-location">School Address</label><textarea id="class-10-school-location" name="class_10_school_location" required></textarea></div>
+                        </div>
+                    </fieldset>
+                    <fieldset class="form-section academic-subsection">
+                        <legend>Class 12</legend>
+                        <div class="form-grid">
+                            <div class="form-field"><label for="class-12-marks">Marks Obtained</label><input type="number" id="class-12-marks" name="class_12_marks" min="0" step="any" required></div>
+                            <div class="form-field"><label for="class-12-total-marks">Total Marks</label><input type="number" id="class-12-total-marks" name="class_12_total_marks" min="1" step="any" required></div>
+                            <div class="form-field"><label for="class-12-percentage">Percentage</label><input type="text" id="class-12-percentage" name="class_12_percentage" placeholder="Calculated automatically" readonly></div>
+                            <div class="form-field"><label for="class-12-roll-number">Roll Number</label><input type="text" id="class-12-roll-number" name="class_12_roll_number" required></div>
+                            <div class="form-field"><label for="class-12-year">Passing Year</label><input type="number" id="class-12-year" name="class_12_passing_year" min="2000" max="2100" title="Enter a passing year from 2000 onward." required></div>
+                            <div class="form-field"><label for="class-12-school-name">School Name</label><input type="text" id="class-12-school-name" name="class_12_school_name" required></div>
+                            <div class="form-field"><label for="class-12-school-state">School State</label><select id="class-12-school-state" name="class_12_school_state" required><option value="">Select state or union territory</option></select></div>
+                            <div class="form-field"><label for="class-12-school-city">School City</label><select id="class-12-school-city" name="class_12_school_city" required disabled><option value="">Select a state first</option></select></div>
+                            <div class="form-field" id="class-12-other-school-city-field" hidden><label for="class-12-other-school-city">Other School City</label><input type="text" id="class-12-other-school-city" name="class_12_other_school_city"></div>
+                            <div class="form-field"><label for="class-12-school-pincode">School Pincode</label><input type="text" id="class-12-school-pincode" name="class_12_school_pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" title="Enter a 6-digit pincode" required><p class="pin-lookup-hint">Enter PIN code first to auto-fill State &amp; City.</p><p class="pin-lookup-status" id="class-12-school-pincode-status" role="status" aria-live="polite" hidden></p></div>
+                            <div class="form-field full-width"><label for="class-12-school-location">School Address</label><textarea id="class-12-school-location" name="class_12_school_location" required></textarea></div>
+                        </div>
+                    </fieldset>
+                    <fieldset class="form-section academic-subsection">
+                        <legend>Entrance Exam</legend>
+                        <div class="form-grid">
+                            <div class="form-field"><label for="entrance-exam-name">Entrance Exam Name</label><input type="text" id="entrance-exam-name" name="entrance_exam_name" required></div>
+                            <div class="form-field"><label for="entrance-application-number">Entrance Application Number</label><input type="text" id="entrance-application-number" name="entrance_application_number" required></div>
+                            <div class="form-field">
+                                <label for="entrance-score-type">Score Type</label>
+                                <select id="entrance-score-type" name="entrance_score_type" required>
+                                    <option value="">Choose score type</option>
+                                    <option value="Marks">Marks</option>
+                                    <option value="Percentile">Percentile</option>
+                                </select>
+                            </div>
+                            <div class="form-field"><label for="entrance-marks-percentile">Entrance Exam Score</label><input type="number" id="entrance-marks-percentile" name="entrance_marks_percentile" min="0" step="any" placeholder="Select score type first" required disabled></div>
+                        </div>
+                    </fieldset>
+                </fieldset>
+                <div class="form-actions">
+                    <button class="back-button" type="button" data-back="index2.html?step=personal">Back</button>
+                    <button class="reset-button" type="reset">Reset</button>
+                    <button class="next-button" type="button" data-next="index4.html">Next</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="form-state.js"></script>
+</body>
+</html>

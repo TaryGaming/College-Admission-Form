@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Review Application | Admission Form</title>
+    <link rel="stylesheet" href="admission.css">
+</head>
+<body>
+    <header class="box site-header">
+        <div class="left-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFiamzT3mtTsSc43jD4iywyCypDPoIm5uEGmIhHUq0gSQC8DkcOvzlvhE&s=10" alt="Official crest seal of Madhav Institute of Technology and Science, Gwalior">
+        </div>
+        <div class="center-text">
+            <div class="hindi-title">माधव प्रौद्योगिकी एवं विज्ञान संस्थान, ग्वालियर (म.प्र.), भारत</div>
+            <div class="english-title">MADHAV INSTITUTE OF TECHNOLOGY &amp; SCIENCE, GWALIOR (M.P.), INDIA</div>
+            <div class="status-deemed">Deemed University</div>
+            <div class="declaration-text">(Declared under Distinct Category by Ministry of Education, Government of India)</div>
+            <div class="naac-rating">NAAC ACCREDITED WITH A++ GRADE</div>
+        </div>
+        <div class="right-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp2v7QZM4KKl48TxULTND4VnPQHC-QDqdHZgBt4Tm0I-KYjz6XNlAQdZM&amp;s=10" alt="MITS Modern Logo">
+        </div>
+    </header>
+
+    <main>
+        <section class="box admission-form" aria-labelledby="review-title">
+            <h1 id="review-title">Review Application</h1>
+            <nav class="admission-progress" aria-label="Admission progress">
+                <ol class="progress-steps">
+                    <li class="progress-step"><span class="progress-step-name">Degree</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Personal Details</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Academic Details</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Uploads</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step is-current" aria-current="step"><span class="progress-step-name">Review</span><span class="progress-dot" aria-hidden="true"></span></li>
+                </ol>
+            </nav>
+            <div id="review-details"></div>
+            <section class="review-group" aria-labelledby="uploaded-images-title">
+                <h2 id="uploaded-images-title">Uploaded Images</h2>
+                <div class="upload-preview-list" id="review-uploads"></div>
+            </section>
+            <form id="final-submit-form" name="application-form" method="POST" action="index6.html" data-netlify="true" enctype="multipart/form-data">
+                <input type="hidden" name="form-name" value="application-form">
+                <p class="form-error" role="alert" aria-live="assertive" hidden></p>
+                <input type="hidden" name="course_level" data-field>
+                <input type="hidden" name="program" data-field>
+                <input type="hidden" name="full_name" data-field>
+                <input type="hidden" name="student_mobile" data-field>
+                <input type="hidden" name="student_email" data-field>
+                <input type="hidden" name="date_of_birth" data-field>
+                <input type="hidden" name="gender" data-field>
+                <input type="hidden" name="blood_group" data-field>
+                <input type="hidden" name="category" data-field>
+                <input type="hidden" name="religion" data-field>
+                <input type="hidden" name="father_name" data-field>
+                <input type="hidden" name="father_occupation" data-field>
+                <input type="hidden" name="father_mobile" data-field>
+                <input type="hidden" name="father_email" data-field>
+                <input type="hidden" name="mother_name" data-field>
+                <input type="hidden" name="mother_occupation" data-field>
+                <input type="hidden" name="mother_mobile" data-field>
+                <input type="hidden" name="mother_email" data-field>
+                <input type="hidden" name="address" data-field>
+                <input type="hidden" name="state" data-field>
+                <input type="hidden" name="city" data-field>
+                <input type="hidden" name="other_city" data-field>
+                <input type="hidden" name="pincode" data-field>
+                <input type="hidden" name="class_10_marks" data-field>
+                <input type="hidden" name="class_10_total_marks" data-field>
+                <input type="hidden" name="class_10_percentage" data-field>
+                <input type="hidden" name="class_10_roll_number" data-field>
+                <input type="hidden" name="class_10_passing_year" data-field>
+                <input type="hidden" name="class_10_school_name" data-field>
+                <input type="hidden" name="class_10_school_location" data-field>
+                <input type="hidden" name="class_10_school_state" data-field>
+                <input type="hidden" name="class_10_school_city" data-field>
+                <input type="hidden" name="class_10_other_school_city" data-field>
+                <input type="hidden" name="class_10_school_pincode" data-field>
+                <input type="hidden" name="class_12_marks" data-field>
+                <input type="hidden" name="class_12_total_marks" data-field>
+                <input type="hidden" name="class_12_percentage" data-field>
+                <input type="hidden" name="class_12_roll_number" data-field>
+                <input type="hidden" name="class_12_passing_year" data-field>
+                <input type="hidden" name="class_12_school_name" data-field>
+                <input type="hidden" name="class_12_school_location" data-field>
+                <input type="hidden" name="class_12_school_state" data-field>
+                <input type="hidden" name="class_12_school_city" data-field>
+                <input type="hidden" name="class_12_other_school_city" data-field>
+                <input type="hidden" name="class_12_school_pincode" data-field>
+                <input type="hidden" name="entrance_exam_name" data-field>
+                <input type="hidden" name="entrance_application_number" data-field>
+                <input type="hidden" name="entrance_score_type" data-field>
+                <input type="hidden" name="entrance_marks_percentile" data-field>
+                <input type="file" name="student_photo" accept="image/*" hidden>
+                <input type="file" name="student_signature" accept="image/*" hidden>
+                <input type="file" name="class_10_marksheet" accept="image/*" hidden>
+                <input type="file" name="class_12_marksheet" accept="image/*" hidden>
+                <input type="file" name="entrance_exam_scorecard" accept="image/*" hidden>
+                <div class="form-actions">
+                    <button class="back-button" type="button" data-back="index4.html">Back</button>
+                    <button class="reset-button" type="button" data-reset-all>Reset Form</button>
+                    <button class="submit-button" type="submit">Submit Application</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="form-state.js"></script>
+</body>
+</html>

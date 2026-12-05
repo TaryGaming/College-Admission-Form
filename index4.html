@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Uploads | Admission Form</title>
+    <link rel="stylesheet" href="admission.css">
+</head>
+<body>
+    <header class="box site-header">
+        <div class="left-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFiamzT3mtTsSc43jD4iywyCypDPoIm5uEGmIhHUq0gSQC8DkcOvzlvhE&s=10" alt="Official crest seal of Madhav Institute of Technology and Science, Gwalior">
+        </div>
+        <div class="center-text">
+            <div class="hindi-title">माधव प्रौद्योगिकी एवं विज्ञान संस्थान, ग्वालियर (म.प्र.), भारत</div>
+            <div class="english-title">MADHAV INSTITUTE OF TECHNOLOGY &amp; SCIENCE, GWALIOR (M.P.), INDIA</div>
+            <div class="status-deemed">Deemed University</div>
+            <div class="declaration-text">(Declared under Distinct Category by Ministry of Education, Government of India)</div>
+            <div class="naac-rating">NAAC ACCREDITED WITH A++ GRADE</div>
+        </div>
+        <div class="right-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp2v7QZM4KKl48TxULTND4VnPQHC-QDqdHZgBt4Tm0I-KYjz6XNlAQdZM&amp;s=10" alt="MITS Modern Logo">
+        </div>
+    </header>
+
+    <main>
+        <section class="box admission-form" aria-labelledby="admission-title">
+            <h1 id="admission-title">Admission Form</h1>
+            <nav class="admission-progress" aria-label="Admission progress">
+                <ol class="progress-steps">
+                    <li class="progress-step"><span class="progress-step-name">Degree</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Personal Details</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Academic Details</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step is-current" aria-current="step"><span class="progress-step-name">Uploads</span><span class="progress-dot" aria-hidden="true"></span></li>
+                    <li class="progress-step"><span class="progress-step-name">Review</span><span class="progress-dot" aria-hidden="true"></span></li>
+                </ol>
+            </nav>
+            <form data-step="uploads">
+                <p class="form-error" role="alert" aria-live="assertive" hidden>All details are mandatory. Please complete every required field before continuing.</p>
+                <fieldset class="form-section step-uploads">
+                    <legend>Uploads</legend>
+                    <div class="form-grid">
+                        <p class="upload-limit-notice full-width" role="note">Each image must be 1 MB or smaller. The limit applies to each photo or document image individually.</p>
+                        <div class="form-field"><label for="student-photo">Photo</label><input type="file" id="student-photo" name="student_photo" accept="image/*" required><p class="upload-selection-status" role="status" aria-live="polite" hidden></p></div>
+                        <div class="form-field"><label for="student-signature">Signature</label><input type="file" id="student-signature" name="student_signature" accept="image/*" required><p class="upload-selection-status" role="status" aria-live="polite" hidden></p></div>
+                        <div class="form-field"><label for="class-10-marksheet">Class 10 Marksheet</label><input type="file" id="class-10-marksheet" name="class_10_marksheet" accept="image/*" required><p class="upload-selection-status" role="status" aria-live="polite" hidden></p></div>
+                        <div class="form-field"><label for="class-12-marksheet">Class 12 Marksheet</label><input type="file" id="class-12-marksheet" name="class_12_marksheet" accept="image/*" required><p class="upload-selection-status" role="status" aria-live="polite" hidden></p></div>
+                        <div class="form-field"><label for="entrance-exam-scorecard">Entrance Exam Scorecard</label><input type="file" id="entrance-exam-scorecard" name="entrance_exam_scorecard" accept="image/*" required><p class="upload-selection-status" role="status" aria-live="polite" hidden></p></div>
+                    </div>
+                </fieldset>
+                <div class="form-actions">
+                    <button class="back-button" type="button" data-back="index3.html">Back</button>
+                    <button class="reset-button" type="reset">Reset</button>
+                    <button class="next-button" type="button" data-next="index5.html">Next</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="form-state.js"></script>
+</body>
+</html>

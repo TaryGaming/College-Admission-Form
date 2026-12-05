@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thank You | Admission Application</title>
+    <link rel="stylesheet" href="admission.css">
+    
+</head>
+<body class="thank-you-page">
+    <header class="box site-header">
+        <div class="left-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFiamzT3mtTsSc43jD4iywyCypDPoIm5uEGmIhHUq0gSQC8DkcOvzlvhE&s=10" alt="Official crest seal of Madhav Institute of Technology and Science, Gwalior">
+        </div>
+        <div class="center-text">
+            <div class="hindi-title">माधव प्रौद्योगिकी एवं विज्ञान संस्थान, ग्वालियर (म.प्र.), भारत</div>
+            <div class="english-title">MADHAV INSTITUTE OF TECHNOLOGY &amp; SCIENCE, GWALIOR (M.P.), INDIA</div>
+            <div class="status-deemed">Deemed University</div>
+            <div class="declaration-text">(Declared under Distinct Category by Ministry of Education, Government of India)</div>
+            <div class="naac-rating">NAAC ACCREDITED WITH A++ GRADE</div>
+        </div>
+        <div class="right-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp2v7QZM4KKl48TxULTND4VnPQHC-QDqdHZgBt4Tm0I-KYjz6XNlAQdZM&amp;s=10" alt="MITS Modern Logo">
+        </div>
+    </header>
+    <main>
+        <h1>Thank You for Your Application</h1>
+        <p class="confirmation">Your admission application has been submitted. We appreciate your interest in Madhav Institute of Technology and Science.</p>
+
+        <form name="admission-feedback" method="POST" action="index6.html" data-netlify="true">
+            <input type="hidden" name="form-name" value="admission-feedback">
+            <fieldset>
+                <legend>How was the admission form?</legend>
+                <div class="rating-options">
+                    <label><input type="radio" name="form_experience" value="Very easy" required> Very easy</label>
+                    <label><input type="radio" name="form_experience" value="Easy"> Easy</label>
+                    <label><input type="radio" name="form_experience" value="Okay"> Okay</label>
+                    <label><input type="radio" name="form_experience" value="Difficult"> Difficult</label>
+                    <label><input type="radio" name="form_experience" value="Very difficult"> Very difficult</label>
+                </div>
+            </fieldset>
+
+            <label class="comments-label" for="feedback-comments">Comments (optional)</label>
+            <textarea id="feedback-comments" name="feedback_comments" placeholder="Share any feedback about the application form"></textarea>
+
+            <p>
+                <button type="submit">Send Feedback</button>
+                <a class="return-link" href="index1.html">Return to the admission form</a>
+            </p>
+        </form>
+    </main>
+    <script src="form-state.js"></script>
+</body>
+</html>
